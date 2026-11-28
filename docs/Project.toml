@@ -4,5 +4,6 @@ Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 LegacyCropModels = "fafe21e4-58fd-4103-9131-b905c621aa1b"
 
 [compat]
-Cropbox = "0.3"
+Cropbox = "0.4"
 Documenter = "1"
+julia = "1.13"
